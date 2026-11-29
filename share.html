@@ -97,7 +97,6 @@
         Κοινοποίηση από το κινητό
       </button>
       <a id="viberBtn" class="btn btn-viber" href="#">Αποστολή στο Viber</a>
-      <a id="waBtn" class="btn btn-wa" href="#">Αποστολή στο WhatsApp</a>
       <a id="smsBtn" class="btn btn-sms" href="#">Αποστολή με SMS</a>
       <a id="fbBtn" class="btn btn-fb" href="#" target="_blank" rel="noopener">Κοινοποίηση στο Facebook</a>
       <button id="copyBtn" class="btn btn-copy" type="button">Αντιγραφή συνδέσμου (για Messenger)</button>
@@ -113,7 +112,6 @@
     const fullText = shareMsg + "\n" + surveyUrl;
 
     document.getElementById("viberBtn").href = "viber://forward?text=" + encodeURIComponent(fullText);
-    document.getElementById("waBtn").href = "https://wa.me/?text=" + encodeURIComponent(fullText);
     document.getElementById("smsBtn").href = "sms:?&body=" + encodeURIComponent(fullText);
     document.getElementById("fbBtn").href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(surveyUrl);
 
@@ -155,13 +153,13 @@
           });
         } catch (err) {
           if (err && err.name === "AbortError") return;
-          copyLink("Ο σύνδεσμος αντιγράφηκε! Κάντε επικόλληση στο Messenger ή όπου θέλετε.");
+          copyLink("Ο σύνδεσμος αντιγράφηκε! Κάντε επικόλληση όπου θέλετε.");
         }
       });
     }
 
     copyBtn.addEventListener("click", () => {
-      copyLink("Αντιγράφηκε! Κάντε επικόλληση στο Messenger ή σε οποιαδήποτε συνομιλία.");
+      copyLink("Αντιγράφηκε! Κάντε επικόλληση σε οποιαδήποτε συνομιλία.");
     });
   </script>
 </body>
